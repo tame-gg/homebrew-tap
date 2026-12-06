@@ -1,8 +1,10 @@
 cask "powerflow" do
-  version "0.2.5-macos27"
-  sha256 "8fa0aa08649e371e3f3a3a840b9575bc94d0d1a44373e84da815fd674c7c54ba"
+  version "2026.49.1"
+  sha256 "8f23db4f64f7946c654b4433417cb903a73764e815336d4d89abc6034dd05c62"
 
-  url "https://github.com/tame-gg/powerflow/releases/download/v#{version}/Powerflow-macos27-aarch64.zip"
+  # Versions are YYYY-WEEK-BUILD: stored dotted so Homebrew can compare them,
+  # tagged with hyphens (2026.49.1 -> v2026-49-1).
+  url "https://github.com/tame-gg/powerflow/releases/download/v#{version.dots_to_hyphens}/Powerflow-aarch64.zip"
   name "Powerflow"
   desc "Menu bar power usage and charging monitor"
   homepage "https://github.com/tame-gg/powerflow"
@@ -43,6 +45,6 @@ cask "powerflow" do
     Then open Powerflow from Applications (or Spotlight).
 
     Project: https://github.com/tame-gg/powerflow
-    Release: https://github.com/tame-gg/powerflow/releases/tag/v#{version}
+    Release: https://github.com/tame-gg/powerflow/releases/tag/v#{version.dots_to_hyphens}
   EOS
 end
