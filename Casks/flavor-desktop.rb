@@ -1,11 +1,12 @@
 cask "flavor-desktop" do
-  arch arm: "arm64", intel: "amd64"
+  arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.0-beta.7"
-  sha256 arm:   "5947620b14dee493a136a129d0e8c17b16fe1121ebd6ee04d15fedddbaeffc48",
-         intel: "686cf9854497eaf147f78c9aee8426dbb773e5aca62924a270066fbfbe09dde7"
+  version "2.0.1"
+  sha256 arm:   "7d025c56be8ac8e99e9c61ade30ce07703f398461dfd15facc189a008e7dddf6",
+         intel: "b2c79f6c1792145aa52b45b4ce0c110893fdaf15b7b4520ccf8c52fed23fce68"
 
-  url "https://github.com/tame-gg/Flavor/releases/download/v#{version}/flavor-#{version}-darwin-#{arch}.tar.gz"
+  url "https://cdn.tame.gg/flavor-desktop/v1/#{arch}/#{version}/#{sha256}/Flavor.zip"
+  auto_updates true
   name "Flavor"
   desc "Desktop app for several Tailscale and Headscale networks side by side"
   homepage "https://github.com/tame-gg/Flavor"
@@ -13,7 +14,7 @@ cask "flavor-desktop" do
   depends_on formula: "tame-gg/tap/flavor"
   depends_on :macos
 
-  app "flavor-#{version}-darwin-#{arch}/Flavor.app"
+  app "Flavor.app"
 
   caveats <<~EOS
     Flavor.app is not notarized yet, so macOS blocks the first launch.
