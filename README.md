@@ -39,7 +39,7 @@ brew install --cask tame-gg/tap/spotifast
 
 The cask installs `Spotifast.app` and the `spotifast` command. If you already have another build of Spotifast, the two use the same application name and settings. Spotify Premium is required for playback.
 
-The app is ad-hoc signed and has not been notarized by Apple. If macOS blocks first launch, [review the app in Privacy & Security](https://support.apple.com/guide/mac-help/mh40616/mac).
+The [macOS build](https://github.com/tame-gg/homebrew-tap/releases/tag/spotifast-0.19.0-2) is signed by LunarLabs LLC and notarized by Apple.
 
 ```bash
 brew upgrade --cask tame-gg/tap/spotifast

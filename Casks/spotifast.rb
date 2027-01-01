@@ -1,8 +1,8 @@
 cask "spotifast" do
-  version "0.19.0"
-  sha256 "ce988872791b1c31632434a72b48db3f1320e6554e9567f6a62a10a0f4ec4c7f"
+  version "0.19.0,2"
+  sha256 "f84e2b9762e5645cee828e4c52f8969cf693719df55d6a15816c17f88345a0fc"
 
-  url "https://github.com/tame-gg/homebrew-tap/releases/download/spotifast-#{version}/Spotifast-universal.zip"
+  url "https://github.com/tame-gg/homebrew-tap/releases/download/spotifast-#{version.csv.first}-#{version.csv.second}/Spotifast-universal.zip"
   name "Spotifast"
   desc "Native Spotify client with the tame.gg marketplace, themes and synced lyrics"
   homepage "https://github.com/tame-gg/spotifast"
@@ -11,10 +11,4 @@ cask "spotifast" do
 
   app "Spotifast.app"
   binary "#{appdir}/Spotifast.app/Contents/MacOS/Spotifast", target: "spotifast"
-
-  caveats <<~EOS
-    This tame.gg build is ad-hoc signed and has not been notarized by Apple.
-    If macOS blocks first launch, review it in System Settings > Privacy & Security.
-    Update this build with brew upgrade --cask tame-gg/tap/spotifast.
-  EOS
 end
