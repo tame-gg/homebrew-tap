@@ -17,6 +17,16 @@ brew trust tame-gg/tap
 ```
 
 
+## Install Kestrel
+
+[Kestrel](https://github.com/tame-gg/Kestrel) monitors system resources and controls fans on supported Macs. Homebrew selects the signed, notarized build for Apple silicon or Intel. Requires macOS Monterey or later.
+
+```bash
+brew install --cask tame-gg/tap/kestrel
+```
+
+On macOS 13 or later, choose **Fans → Set up fan control** and approve Kestrel in System Settings to enable manual fan controls. Monitoring works without this permission.
+
 ## Install FreshLock
 
 [FreshLock](https://github.com/tame-gg/freshlock) protects any macOS app with Touch ID, Apple Watch, or your Mac password.
