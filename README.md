@@ -27,6 +27,25 @@ brew install --cask tame-gg/tap/kestrel
 
 On macOS 13 or later, choose **Fans → Set up fan control** and approve Kestrel in System Settings to enable manual fan controls. Monitoring works without this permission.
 
+## Install Spotifast
+
+[Spotifast](https://github.com/tame-gg/spotifast) is a native Spotify client for Apple Silicon and Intel Macs. The tame.gg build includes the [marketplace](https://github.com/tame-gg/spotifast/blob/main/MARKETPLACE.md), Spicy Glow and Silk lyrics, and Spicetify palette imports.
+
+```bash
+brew tap tame-gg/tap
+brew trust --cask tame-gg/tap/spotifast
+brew install --cask tame-gg/tap/spotifast
+```
+
+The cask installs `Spotifast.app` and the `spotifast` command. If you already have another build of Spotifast, the two use the same application name and settings. Spotify Premium is required for playback.
+
+The app is ad-hoc signed and has not been notarized by Apple. If macOS blocks first launch, [review the app in Privacy & Security](https://support.apple.com/guide/mac-help/mh40616/mac).
+
+```bash
+brew upgrade --cask tame-gg/tap/spotifast
+brew uninstall --cask tame-gg/tap/spotifast
+```
+
 ## Install FreshLock
 
 [FreshLock](https://github.com/tame-gg/freshlock) protects any macOS app with Touch ID, Apple Watch, or your Mac password.
