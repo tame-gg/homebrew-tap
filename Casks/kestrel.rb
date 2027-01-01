@@ -1,9 +1,9 @@
 cask "kestrel" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.7"
-  sha256 arm:   "54e1ecb1c8f948f841e6a9d70b84f02aba50a090959ba3157eabb4df4d73e613",
-         intel: "5bc71f7908501f22ae14188dfba3551eb9db5568660f65aa7a6a179654517d0e"
+  version "0.4.8"
+  sha256 arm:   "9ebea3d80e7b1d57df12f9bf8985f05248ad85293143d6ef3e3ef29ba544effa",
+         intel: "3b4f0d82dfdca74bbce3e369fd272e64e520220ea8ed657bab103c2ed31b298c"
 
   url "https://cdn.tame.gg/kestrel/#{arch}/#{version}/#{sha256}/Kestrel.zip"
   name "Kestrel"
